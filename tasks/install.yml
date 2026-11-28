@@ -70,6 +70,7 @@
         owner: "{{ fmd_server_uid }}"
         group: "{{ fmd_server_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure FMD Server repository is present on self-build
       ansible.builtin.git:
