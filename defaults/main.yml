@@ -294,7 +294,7 @@ fmd_server_configuration: "{{ fmd_server_configuration_yaml | from_yaml | combin
 # Specify the timezone
 fmd_server_environment_variables_tz: UTC
 
-fmd_server_environment_variables_fmd_metricsaddrport: ""
+fmd_server_environment_variables_fmd_metricsaddrport: ":{{ fmd_server_container_metrics_port }}"
 
 # Additional environment variables.
 # See: https://gitlab.com/fmd-foss/fmd-server#via-environment-variables
